@@ -1,5 +1,6 @@
 import { Component, Prop, h } from '@stencil/core';
 import { format } from '../../utils/utils';
+import { animate } from 'animejs';
 
 @Component({
   tag: 'my-component',
@@ -23,6 +24,7 @@ export class MyComponent {
   @Prop() last: string;
 
   private getText(): string {
+    animate(null, {});
     return format(this.first, this.middle, this.last);
   }
 
